@@ -182,7 +182,7 @@ Standard terms for notes that were never meant to be a product.
   tz_offset: +0300
   hobby_ref: vl-hobbyists / photography
   email_prefix: [same as contact form — check the other account]
-  internal: GAA{1nf0rm4nt_03_WORD3}
+  internal: GAA{1nf0rm4nt_03_digital}
   note: this file is indexed. the comment is not hidden from anyone 
   who knows that view-source exists. if you found this, you were 
   supposed to find this. that is how the trail works.
